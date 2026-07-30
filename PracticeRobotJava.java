@@ -1,5 +1,5 @@
 public class PracticeRobotJava {
-    public static void main(String[] args) {
-        System.out.println("hello my nigga");
+        public static void main(String[] args) {
+        System.out.println("hello my nigga how much cutna you made for me today?");
     }
 }
